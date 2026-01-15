@@ -1,0 +1,14 @@
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\bin\Debug\net8.0\EverestEverything.Projects.CourierService.exe
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\bin\Debug\net8.0\EverestEverything.Projects.CourierService.deps.json
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\bin\Debug\net8.0\EverestEverything.Projects.CourierService.runtimeconfig.json
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\bin\Debug\net8.0\EverestEverything.Projects.CourierService.dll
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\bin\Debug\net8.0\EverestEverything.Projects.CourierService.pdb
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.AssemblyInfoInputs.cache
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.AssemblyInfo.cs
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.csproj.CoreCompileInputs.cache
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.dll
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\refint\EverestEverything.Projects.CourierService.dll
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.pdb
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\EverestEverything.Projects.CourierService.genruntimeconfig.cache
+D:\Projects\EverestEverything\EverestEverything.Projects.CourierService\obj\Debug\net8.0\ref\EverestEverything.Projects.CourierService.dll

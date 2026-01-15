@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EverestEverything.Projects.CourierService/1.0.0": {
+        "runtime": {
+          "EverestEverything.Projects.CourierService.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EverestEverything.Projects.CourierService/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
