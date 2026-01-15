@@ -1,4 +1,4 @@
-﻿using EverestEverything.Projects.CourierService.ModelClasses;
+﻿using EverestEverything.Projects.CourierService.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
