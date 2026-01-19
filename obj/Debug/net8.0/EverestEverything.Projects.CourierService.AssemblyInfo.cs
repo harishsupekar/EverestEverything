@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EverestEverything.Projects.CourierService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04bec84739cd09546aea0d28a365523e7c3ce194")]
 [assembly: System.Reflection.AssemblyProductAttribute("EverestEverything.Projects.CourierService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EverestEverything.Projects.CourierService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

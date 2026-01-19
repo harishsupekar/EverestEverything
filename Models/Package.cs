@@ -9,8 +9,8 @@ namespace EverestEverything.Projects.CourierService.Models
     public class Package
     {
         public string Id { get; set; }
-        public int Weight { get; set; }
-        public int Distance { get; set; }
+        public decimal Weight { get; set; }
+        public decimal Distance { get; set; }
         public string OfferCode { get; set; }
 
         public decimal Cost { get; set; }
@@ -19,7 +19,7 @@ namespace EverestEverything.Projects.CourierService.Models
         public decimal TotalCost { get; set; }
         public double DeliveryTime { get; set; }
 
-        public Package(string id, int weight, int distance, string offerCode)
+        public Package(string id, decimal weight, decimal distance, string offerCode)
         {
             Id = id;
             Weight = weight;

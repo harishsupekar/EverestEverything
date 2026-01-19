@@ -5,6 +5,18 @@
     {
       "AbsoluteMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|d:\\projects\\everesteverything\\everesteverything.projects.courierservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|d:\\projects\\everesteverything\\everesteverything.projects.courierservice\\self notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|solutionrelative:self notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|d:\\projects\\everesteverything\\everesteverything.projects.courierservice\\interface\\offer001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|solutionrelative:interface\\offer001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|d:\\projects\\everesteverything\\everesteverything.projects.courierservice\\services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07D06687-9DB8-42AF-AFC8-C762D7DE9D30}|EverestEverything.Projects.CourierService.csproj|solutionrelative:services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -25,6 +37,49 @@
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryService.cs",
+              "DocumentMoniker": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\Services\\DeliveryService.cs",
+              "RelativeDocumentMoniker": "Services\\DeliveryService.cs",
+              "ToolTip": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\Services\\DeliveryService.cs",
+              "RelativeToolTip": "Services\\DeliveryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:40:07.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Offer001.cs",
+              "DocumentMoniker": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\Interface\\Offer001.cs",
+              "RelativeDocumentMoniker": "Interface\\Offer001.cs",
+              "ToolTip": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\Interface\\Offer001.cs",
+              "RelativeToolTip": "Interface\\Offer001.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T07:14:21.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "self notes.txt",
+              "DocumentMoniker": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\self notes.txt",
+              "RelativeDocumentMoniker": "self notes.txt",
+              "ToolTip": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\self notes.txt",
+              "RelativeToolTip": "self notes.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-18T04:35:45.649Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
@@ -32,9 +87,9 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\Projects\\EverestEverything\\EverestEverything.Projects.CourierService\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T05:18:54.596Z",
+              "WhenOpened": "2026-01-15T10:03:25.693Z",
               "EditorCaption": ""
             }
           ]

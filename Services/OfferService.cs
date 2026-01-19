@@ -19,15 +19,13 @@ namespace EverestEverything.Projects.CourierService.Services
 
         public async Task<decimal> ApplyOfferAsync(Package pkg)
         {
-            return await Task.Run(() =>
+            if (_offers.TryGetValue(pkg.OfferCode, out var offer) &&
+                offer.IsApplicable(pkg))
             {
-                if (_offers.TryGetValue(pkg.OfferCode, out var offer) &&
-                    offer.IsApplicable(pkg))
-                {
-                    return offer.GetDiscount(pkg.Cost);
-                }
-                return 0m;
-            });
+                return offer.GetDiscount(pkg.Cost);
+            }
+
+            return 0m;
         }
     }
 }

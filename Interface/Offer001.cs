@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace EverestEverything.Projects.CourierService.Interface
 {
-    public class Offer001
+    public class Offer001: IOffer
     {
         public string Code => "OFR001";
         public int MaxDistance => 200;
@@ -25,7 +25,7 @@ namespace EverestEverything.Projects.CourierService.Interface
                    p.Weight <= MaxWeight;
         }
 
-        public decimal Discount(decimal cost)
+        public decimal GetDiscount(decimal cost)
         {
             return cost * 0.10m;
         }

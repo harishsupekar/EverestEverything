@@ -26,7 +26,7 @@ namespace EverestEverything.Projects.CourierService.Services
 
                     var shipment = SelectShipment(remaining, maxWeight);
 
-                    double maxDistance = shipment.Max(p => p.Distance);
+                    decimal maxDistance = shipment.Max(p => p.Distance);
                     double travelTime = (double)maxDistance / speed;
 
                     foreach (var pkg in shipment)
@@ -44,7 +44,7 @@ namespace EverestEverything.Projects.CourierService.Services
             List<Package> packages, int maxWeight)
         {
             var shipment = new List<Package>();
-            int currentWeight = 0;
+            decimal currentWeight = 0;
 
             foreach (var pkg in packages.OrderByDescending(p => p.Weight))
             {

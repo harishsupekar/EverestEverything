@@ -16,18 +16,16 @@ namespace EverestEverything.Projects.CourierService.Services
             _offerService = offerService;
         }
 
-        public async Task CalculateCostsAsync(
-            List<Package> packages,
-            int baseCost)
+        public async Task CalculateCostsAsync(List<Package> packages, int baseCost)
         {
-            var tasks = packages.Select(async pkg =>
+            foreach (var pkg in packages)
             {
                 pkg.Cost = baseCost + (pkg.Weight * 10) + (pkg.Distance * 5);
-                pkg.Discount = await _offerService.ApplyOfferAsync(pkg);
-                pkg.TotalCost = pkg.Cost - pkg.Discount;
-            });
 
-            await Task.WhenAll(tasks);
+                pkg.Discount = await _offerService.ApplyOfferAsync(pkg);
+
+                pkg.TotalCost = pkg.Cost - pkg.Discount;
+            }
         }
     }
 }

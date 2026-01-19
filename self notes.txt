@@ -1,1 +1,9 @@
-﻿
+﻿In short:
+
+a lady has started courier service business in her local area with his delivery boys/drivers/firends. 
+Initially she invested some amount in vehicles to transfer courier.
+
+There is a base formule for calculation. but for business promotional purpose there they are proving offers and if any courier matches that offer, cost calculation and discount will be provided accordingly.
+things to remember : offer should be add in future, so it should be minimul changes and should follow principles properly.
+
+
